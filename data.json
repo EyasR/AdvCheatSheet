@@ -1,0 +1,38 @@
+[
+  {
+    "language": "HTML",
+    "title": "Boilerplate",
+    "code": "<!DOCTYPE html>\n<html>\n<head>\n  <title>Title</title>\n</head>\n<body>\n\n</body>\n</html>",
+    "description": "The starting structure for every single webpage."
+  },
+  {
+    "language": "HTML",
+    "title": "Hyperlink",
+    "code": "<a href=\"https://google.com\">Click Here</a>",
+    "description": "Creates a clickable link to another page."
+  },
+  {
+    "language": "CSS",
+    "title": "Flexbox Center",
+    "code": "display: flex;\njustify-content: center;\nalign-items: center;",
+    "description": "The easiest way to perfectly center something."
+  },
+  {
+    "language": "CSS",
+    "title": "Hover Effect",
+    "code": ".button:hover {\n  background-color: red;\n}",
+    "description": "Changes how an element looks when the mouse is over it."
+  },
+  {
+    "language": "JavaScript",
+    "title": "Console Log",
+    "code": "console.log(\"Hello Developer!\");",
+    "description": "Prints a message to the browser's secret developer console."
+  },
+  {
+    "language": "JavaScript",
+    "title": "Event Listener",
+    "code": "button.addEventListener(\"click\", function() {\n  alert(\"Clicked!\");\n});",
+    "description": "Waits for the user to do something, like click a button."
+  }
+]

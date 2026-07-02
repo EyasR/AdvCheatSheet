@@ -1,0 +1,194 @@
+/* --- THEME VARIABLES --- */
+:root {
+  --bg-color: #f4f4f9;
+  --text-color: #333333;
+  --card-bg: #ffffff;
+  --code-bg: #e8e8e8;
+  --code-text: #d6336c;
+  --border-color: #dddddd;
+}
+
+/* Dark Mode Overrides */
+[data-theme="dark"] {
+  --bg-color: #1a1a2e;
+  --text-color: #f4f4f9;
+  --card-bg: #16213e;
+  --code-bg: #0f3460;
+  --code-text: #e94560;
+  --border-color: #333344;
+}
+
+/* --- MAIN STYLES --- */
+body {
+  font-family: system-ui, sans-serif;
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  transition: background-color 0.3s, color 0.3s;
+  margin: 0;
+  padding: 20px;
+}
+
+header {
+  text-align: center;
+}
+
+.toolbar {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  margin-bottom: 30px;
+}
+
+button, input, select {
+  padding: 10px 15px;
+  border: none;
+  border-radius: 8px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+#search-bar {
+  border: 2px solid var(--border-color);
+  background-color: var(--card-bg);
+  color: var(--text-color);
+  width: 250px;
+}
+
+/* --- ADD ITEM FORM --- */
+.add-item-section {
+  background-color: var(--card-bg);
+  border: 1px solid var(--border-color);
+  border-radius: 12px;
+  padding: 20px;
+  max-width: 800px;
+  margin: 0 auto 30px auto;
+}
+
+.add-item-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.add-item-header h2 {
+  margin: 0;
+  font-size: 18px;
+}
+
+.collapsed {
+  display: none;
+}
+
+#add-item-form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.form-row {
+  display: flex;
+  gap: 10px;
+}
+
+.form-row select, .form-row input {
+  flex: 1;
+}
+
+select, textarea, input[type="text"] {
+  padding: 10px;
+  border: 2px solid var(--border-color);
+  border-radius: 8px;
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  font-family: inherit;
+}
+
+textarea {
+  resize: vertical;
+  min-height: 80px;
+  font-family: monospace;
+}
+
+#submit-btn {
+  background-color: #007bff;
+  color: white;
+  font-weight: bold;
+}
+
+#submit-btn:hover {
+  background-color: #0056b3;
+}
+
+#clear-data-btn {
+  background-color: transparent;
+  color: #ff4d4d;
+  border: 1px solid #ff4d4d;
+}
+
+#clear-data-btn:hover {
+  background-color: #ff4d4d;
+  color: white;
+}
+
+/* --- LAYOUTS (GRID VS LIST) --- */
+.grid-view {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.list-view {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+/* --- CARD DESIGN --- */
+.card {
+  background-color: var(--card-bg);
+  border: 1px solid var(--border-color);
+  padding: 20px;
+  border-radius: 12px;
+  position: relative;
+}
+
+.section-title {
+  grid-column: 1 / -1;
+  border-bottom: 2px solid var(--border-color);
+  padding-bottom: 10px;
+  margin-top: 30px;
+}
+
+/* --- CODE AND COPY BUTTON --- */
+.code-container {
+  background-color: var(--code-bg);
+  padding: 15px;
+  border-radius: 8px;
+  margin: 15px 0;
+  position: relative;
+}
+
+pre {
+  margin: 0;
+  color: var(--code-text);
+  overflow-x: auto;
+}
+
+.copy-btn {
+  position: absolute;
+  top: 5px;
+  right: 5px;
+  background-color: #4CAF50;
+  color: white;
+  padding: 5px 10px;
+  font-size: 12px;
+}
+
+.copy-btn:hover {
+  background-color: #45a049;
+}

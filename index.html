@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Advanced Cheat Sheet</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header>
+    <h1>🚀 Advanced Cheat Sheet</h1>
+    
+    <div class="toolbar">
+      <input type="text" id="search-bar" placeholder="Search cheat sheet...">
+      <button id="view-toggle">Switch to List View</button>
+      <button id="theme-toggle">🌙 Dark Mode</button>
+    </div>
+  </header>
+
+  <section class="add-item-section">
+    <div class="add-item-header">
+      <h2>➕ Add a New Snippet</h2>
+      <button id="toggle-form-btn">Show Form</button>
+    </div>
+    
+    <div id="form-wrapper" class="collapsed">
+      <form id="add-item-form">
+        <div class="form-row">
+          <select id="new-lang" required>
+            <option value="" disabled selected>Select Language...</option>
+            <option value="HTML">HTML</option>
+            <option value="CSS">CSS</option>
+            <option value="JavaScript">JavaScript</option>
+          </select>
+          <input type="text" id="new-title" placeholder="Title (e.g., Make text bold)" required>
+        </div>
+        
+        <input type="text" id="new-desc" placeholder="What does this code do?" required>
+        <textarea id="new-code" placeholder="Type or paste the code here..." required></textarea>
+        
+        <button type="submit" id="submit-btn">Save to Cheat Sheet</button>
+        <button type="button" id="clear-data-btn">Reset All Data</button>
+      </form>
+    </div>
+  </section>
+
+  <main id="app-container" class="grid-view">
+    </main>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
